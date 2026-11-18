@@ -16,7 +16,7 @@ h1{
     margin: 0 0 14px;
 }
 
-textarea,select{
+select{
     width: 100%;
     margin-bottom: 12px;
     padding: 10px;
@@ -33,6 +33,9 @@ textarea,select,button{
 textarea{
     height: 70px;
     resize: none;
+    width: 95%;
+    margin-bottom: 12px;
+    padding: 10px;
 }
 
 label{
